@@ -3,7 +3,7 @@
   <g fill="#17190b">
     <text x="78" y="112" font-family="monospace" font-size="25" letter-spacing="5">PERSONAL SPACE / 001</text>
     <text x="72" y="300" font-family="Trebuchet MS, Arial, sans-serif" font-size="174" font-weight="900" letter-spacing="-8">ESHA</text>
-    <text x="82" y="365" font-family="monospace" font-size="29">{ a little corner of the internet }</text>
+    <text x="82" y="365" font-family="monospace" font-size="29">{ tears in the typing pool }</text>
   </g>
   <g stroke="#17190b" stroke-width="4" fill="none">
     <path d="M78 145 H920"/><path d="M78 145 l18 -12 M920 145 l-18 -12"/>
@@ -13,12 +13,12 @@
   <rect x="78" y="430" width="830" height="54" fill="#173c24"/>
   <text x="105" y="467" font-family="monospace" font-size="27" fill="#fff0d0">ABOUT ME ✳</text>
   <g font-family="Trebuchet MS, Arial, sans-serif" font-size="30" fill="#17190b">
-    <text x="110" y="535">Just another human with too many tabs open.</text>
-    <text x="110" y="580">Curious mind, creative soul, always exploring</text>
-    <text x="110" y="625">something new. Making things along the way ♡</text>
+    
+    <text x="110" y="580">Terminally and chronically online</text>
+    <text x="110" y="535">Going thru a quarter life crisis</text>
   </g>
   <text x="82" y="725" font-family="monospace" font-size="28" font-weight="bold" fill="#17190b">CURRENTLY INTO</text>
-  <text x="82" y="815" font-family="monospace" font-size="29" fill="#17190b">coding  ✳  music  ✳  design  ✳  the internet</text>
-  <text x="82" y="965" font-family="Trebuchet MS, Arial, sans-serif" font-size="42" font-style="italic" fill="#173c24">thanks for stopping by! ♡</text>
+  <text x="82" y="815" font-family="monospace" font-size="29" fill="#17190b">coding  ✳  music  ✳  cinema ✳  design  ✳  the internet</text>
+  <text x="82" y="965" font-family="Trebuchet MS, Arial, sans-serif" font-size="42" font-style="italic" fill="#173c24">thanks for stopping by</text>
   <text x="82" y="1015" font-family="monospace" font-size="20" letter-spacing="4" fill="#17190b">EST. SOMEWHERE ONLINE</text>
 </svg>
